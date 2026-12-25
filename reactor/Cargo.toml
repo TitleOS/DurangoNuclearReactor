@@ -1,0 +1,8 @@
+[package]
+name = "reactor"
+version = "0.1.0"
+edition = "2021"
+description = "Static PowerPC-to-x64 translator for the Xbox One's xeo3 emulator"
+
+[profile.release]
+debug = 1

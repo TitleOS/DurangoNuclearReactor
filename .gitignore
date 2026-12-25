@@ -1,0 +1,24 @@
+# build outputs
+*.obj
+*.dll
+*.lib
+*.exp
+*.pdb
+__pycache__/
+/reactor/target/
+/work/
+
+# never commit Microsoft or game files
+*.xex
+*.pe
+*.exe
+*.bin
+*.xvd
+
+# our own modules, which make_game.py needs
+!/loader/XamUIAutomation.xex
+!/loader/launch.xex
+!/enrichment/Enrichment.xex
+
+# made from Microsoft's shaders by kernelx/build.cmd: never publish it
+/kernelx/shaders.h
